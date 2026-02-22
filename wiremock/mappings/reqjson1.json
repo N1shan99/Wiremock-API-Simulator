@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/api/example"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": "{\n  \"message\": \"Hello, {{jsonPath request.body '$.name'}}!\",\n  \"timestamp\": \"{{now format='yyyy-MM-dd'T'HH:mm:ss'Z'}}\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}
